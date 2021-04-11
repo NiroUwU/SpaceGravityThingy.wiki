@@ -5,4 +5,5 @@ Included features:
 
 yeah... that's it...
 
-Following Update: - -
+### Following Version:
+[Version 0.9.1](https://github.com/NiroUwU/space-test/wiki/Version-0.9)
